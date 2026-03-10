@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkmyportfolio=globalThis.webpackChunkmyportfolio||[]).push([[183],{183(n,s,i){i.r(s),i.d(s,{default:()=>e});i(43);var l=i(579);const e=function(){return(0,l.jsxs)("section",{children:[(0,l.jsx)("h2",{children:"Contact"}),(0,l.jsx)("p",{children:"Email: nilkanthsa1999@gmail.com"}),(0,l.jsx)("p",{children:"Phone: 9788768888"}),(0,l.jsx)("p",{children:"Address: Pune"})]})}}}]);
+//# sourceMappingURL=183.104fa489.chunk.js.map

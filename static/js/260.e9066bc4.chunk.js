@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkmyportfolio=globalThis.webpackChunkmyportfolio||[]).push([[260],{260(e,o,s){s.r(o),s.d(o,{default:()=>n});s(43);var l=s(579);const n=function(){return(0,l.jsxs)("section",{children:[(0,l.jsx)("h2",{children:"Resume"}),(0,l.jsx)("a",{href:"/resume.pdf",download:!0,children:"Download Resume"})]})}}}]);
+//# sourceMappingURL=260.e9066bc4.chunk.js.map

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkmyportfolio=globalThis.webpackChunkmyportfolio||[]).push([[297],{297(s,i,l){l.r(i),l.d(i,{default:()=>c});l(43);var o=l(579);const c=function(){return(0,o.jsxs)("section",{children:[(0,o.jsx)("h2",{children:"Skills"}),(0,o.jsx)("p",{children:"HTML, CSS, JavaScript, ReactJS, Node.js,SQL"})]})}}}]);
+//# sourceMappingURL=297.1b179d27.chunk.js.map

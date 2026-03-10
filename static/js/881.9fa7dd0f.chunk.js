@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkmyportfolio=globalThis.webpackChunkmyportfolio||[]).push([[881],{881(e,s,i){i.r(s),i.d(s,{default:()=>r});i(43);var n=i(579);const r=function(){return(0,n.jsxs)("section",{children:[(0,n.jsx)("h2",{children:"Projects"}),(0,n.jsxs)("ul",{children:[(0,n.jsx)("p",{children:"Independence Day Website"}),(0,n.jsx)("p",{children:"Tribute to Shivaji Maharaj"}),(0,n.jsx)("p",{children:"Women's Day Website"})]})]})}}}]);
+//# sourceMappingURL=881.9fa7dd0f.chunk.js.map
