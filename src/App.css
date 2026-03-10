@@ -36,3 +36,26 @@
     transform: rotate(360deg);
   }
 }
+
+
+
+body {
+  font-family: Arial;
+  margin: 0;
+  text-align: center;
+  background-image: url(./Image/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-left: 20%;
+  margin-right: 20%;
+}
+
+section {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 20px;
+  }
+}
